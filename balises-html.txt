@@ -1,0 +1,114 @@
+📚 Référence complète des balises HTML (classées par ordre alphabétique)
+Voici une liste pratique des balises HTML avec leur description, Idéal pour réviser ou découvrir le langage HTML ! 👨‍💻👩‍💻
+🔹 A à C
+<!--...--> : Définit un commentaire
+<!DOCTYPE> : Définit le type de document
+<a> : Définit un lien hypertexte
+<abbr> : Définit une abréviation
+<acronym> : (Obsolète en HTML5) Utiliser <abbr> à la place
+<address> : Définit les informations de contact
+<applet> : (Obsolète en HTML5) Utiliser <embed> ou <object>
+<area> : Définit une zone dans une image réactive
+<article> : Définit un article
+<aside> : Définit un contenu secondaire
+<audio> : Intègre du contenu audio
+<b> : Définit du texte en gras
+<base> : Définit l’URL de base pour les liens relatifs
+<basefont> : (Obsolète en HTML5) Utiliser CSS
+<bdi> : Isole une portion de texte avec une direction différente
+<bdo> : Redéfinit la direction du texte
+<big> : (Obsolète) Utiliser CSS
+<blockquote> : Définit une citation longue
+<body> : Définit le corps du document
+<br> : Insère un saut de ligne
+<button> : Définit un bouton cliquable
+<canvas> : Permet de dessiner via JavaScript
+<caption> : Définit une légende de tableau
+<center> : (Obsolète) Utiliser CSS
+<cite> : Définit le titre d'une œuvre
+<code> : Affiche du code informatique
+🔹 D à H
+<col> : Définit des propriétés de colonnes dans un tableau
+<colgroup> : Groupe plusieurs colonnes
+<data> : Ajoute une valeur lisible par machine
+<datalist> : Liste d'options prédéfinies pour un champ
+<dd> : Décrit un terme dans une liste de définitions
+<del> : Texte supprimé
+<details> : Contenu repliable/dépliable
+<dfn> : Définit un terme
+<dialog> : Boîte de dialogue
+<div> : Division ou section générique
+<dl> : Liste de définitions
+<dt> : Définit un terme dans une liste
+<em> : Texte emphatique
+<embed> : Intègre un contenu externe
+<fieldset> : Groupe des champs de formulaire
+<figcaption> : Légende d’un élément figure
+<figure> : Contenu autonome
+<footer> : Pied de page
+<form> : Formulaire HTML
+<h1> à <h6> : Titres de niveau 1 à 6
+<head> : Métadonnées du document
+<header> : En-tête d’un document ou section
+<hr> : Ligne horizontale / séparation
+<html> : Élément racine d’un document HTML
+🔹 I à M
+<i> : Texte en italique (ou voix différente)
+<iframe> : Cadre intégré
+<img> : Image
+<input> : Champ de saisie
+<ins> : Texte ajouté
+<kbd> : Saisie clavier
+<label> : Étiquette pour un champ
+<legend> : Titre d’un <fieldset>
+<li> : Élément de liste
+<link> : Lien vers une ressource externe
+<main> : Contenu principal
+<map> : Carte d'image
+<mark> : Texte mis en surbrillance
+<menu> : Liste non ordonnée
+<meta> : Métadonnées
+<meter> : Mesure dans une plage connue (jauge)
+🔹 N à S
+<nav> : Liens de navigation
+<noscript> : Contenu alternatif sans JavaScript
+<object> : Conteneur de contenu externe
+<ol> : Liste ordonnée
+<optgroup> : Groupe d’options
+<option> : Élément d’une liste déroulante
+<output> : Résultat d’un calcul
+<p> : Paragraphe
+<picture> : Images multiples pour responsive
+<pre> : Texte préformaté
+<progress> : Barre de progression
+<q> : Citation courte
+<ruby>, <rt>, <rp> : Annotations pour caractères asiatiques
+<s> : Texte périmé/erroné
+<samp> : Sortie d’un programme
+<script> : Script JavaScript
+<section> : Section logique
+<select> : Menu déroulant
+<small> : Texte réduit
+<source> : Source alternative pour audio/vidéo
+<span> : Conteneur inline
+<strong> : Texte important
+<style> : Styles CSS internes
+<sub> / <sup> : Indice / exposant
+<summary> : Titre visible d’un <details>
+<svg> : Graphiques vectoriels
+🔹 T à Z
+<table> : Tableau
+<tbody>, <thead>, <tfoot> : Parties du tableau
+<td> : Cellule
+<th> : En-tête de cellule
+<tr> : Ligne
+<template> : Modèle invisible au chargement
+<textarea> : Zone de texte multiligne
+<time> : Temps/date
+<title> : Titre du document (onglet)
+<track> : Sous-titres / pistes médias
+<u> : Texte souligné
+<ul> : Liste non ordonnée
+<var> : Variable
+<video> : Vidéo
+<wbr> : Indique un point de coupure possible
